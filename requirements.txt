@@ -1,0 +1,7 @@
+gradio
+requests
+numpy
+faiss-cpu
+ollama
+SentenceTransformer
+pypdf

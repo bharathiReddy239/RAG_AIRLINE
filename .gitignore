@@ -1,0 +1,8 @@
+venv/
+.gradio/
+__pycache__/
+*.pem
+.venv/
+venv/
+.venv/
+venv/
